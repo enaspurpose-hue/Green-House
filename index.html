@@ -5,29 +5,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fast Code - Foodie</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
 <body>
-    <div class="hero">
+    <div class="hero" id="home">
         <nav>
-            <a href="#" class="logo">Green</a>
+            <a href="#home" class="logo">Green</a>
 
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Humidity</a></li>
-                <li><a href="#">Lighting</a></li>
-                <li><a href="#">Temperature</a></li>
-                <li><a href="#">About Us</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#humidity">Humidity</a></li>
+                <li><a href="#lighting">Lighting</a></li>
+                <li><a href="#temperature">Temperature</a></li>
+                <li><a href="#about">About Us</a></li>
             </ul>
             <button>.....</button>
         </nav>
 
         <div class="content">
             <h2>A Taste Sensation <br> Like No Other</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id blanditiis rem debitis quis consequuntur quia  <br>magni  odio saepe exercitationem adipisci beatae, fugit totam omnis . </p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id blanditiis rem debitis quis consequuntur quia  
+                <br>magni  odio saepe exercitationem adipisci beatae, fugit totam omnis . </p>
 
             <button>Connect BLE</button>
             <button class="know_more">disconnect</button>
         </div>
     </div>
+
+    <!-- SECTIONS WITH BACKGROUND, READINGS, AND ACTION BUTTONS -->
+    <section class="humidity" id="humidity">
+        <h1>Humidity</h1>
+        <div class="reading-box">
+            Humidity: <span id="humidity-value">--%</span>
+        </div>
+        <button class="action-btn">.........</button>
+    </section>
+
+    <section class="lighting" id="lighting">
+        <h1>Lighting</h1>
+        <div class="reading-box">
+            Light Level: <span id="light-value">--</span>
+        </div>
+        <button class="action-btn">........</button>
+    </section>
+
+    <section class="temperature" id="temperature">
+        <h1>Temperature</h1>
+        <div class="reading-box">
+            Temperature: <span id="temp-value">--°C</span>
+        </div>
+        <button class="action-btn">......</button>
+    </section>
+
+    <section class="about" id="about">
+        <h1>About Us</h1>
+        <div class="reading-box">
+            Smart environment control using BLE + Microbit.
+        </div>
+        <button class="action-btn">Learn More</button>
+    </section>
+
 </body>
 </html>
