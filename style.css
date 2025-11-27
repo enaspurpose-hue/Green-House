@@ -7,10 +7,24 @@
     list-style: none;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+.body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+    padding-top: 80px;
+
+}
+
 .hero {
     position: relative;
     min-height: 100vh;
-    background: url(gh.jpg) center/cover no-repeat;
+    background: url(gh.png) center/cover no-repeat;
     z-index: 1;
 }
 
@@ -22,19 +36,30 @@
     width: 100%;
     height: 100%;
     background: rgba(235, 238, 235, 0.8);
-    /* adjust transparency */
     z-index: -1;
 }
 
-
-nav {
+/* nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 90%;
     margin: auto;
     padding-top: 20px;
-  
+} */
+ nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    padding: 20px 20px;
+    position: fixed;  /* ← make the whole nav fixed */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.4); /* optional: keeps nav readable */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* optional shadow */
 }
 
 
@@ -67,6 +92,7 @@ nav ul li a {
 nav ul li a:hover {
     color: #2b5026;
     border-bottom: 2px solid #2b5026;
+    border-top: 2px solid #2b5026;
 }
 
 nav button {
@@ -128,4 +154,67 @@ p {
 .content button.know_more:hover {
     background: #2b5026;
     color: #eee;
+}
+
+/* -------------------- SECTIONS STYLING + BACKGROUND COLORS -------------------- */
+
+section {
+    padding: 80px 60px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    color: #1b8f3a; /* green text */
+    border-top: 1px solid #dbe8d8;
+    border-bottom: 1px solid #dbe8d8;
+}
+
+/* Section background colors */
+.humidity {
+    background-color: #e8f5e4; /* light green */
+}
+.lighting {
+    background-color: #f0fff4; /* pale green */
+}
+.temperature {
+    background-color: #e8ffe8; /* very light green */
+}
+.about {
+    background-color: #f5fff7; /* extremely light green */
+}
+
+/* Section content styling */
+section h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.reading-box {
+    background: #f4fdf6;
+    border: 2px solid #1a8f3a;
+    padding: 25px;
+    font-size: 25px;
+    width: 350px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.action-btn {
+    background-color: #1b8f3a;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 15px;
+    cursor: pointer;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    transform: scale(0.95);
+    background-color: #15792f;
 }
